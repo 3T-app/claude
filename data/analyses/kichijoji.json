@@ -366,6 +366,10 @@
   },
   "updates": [
     {
+      "date": "2026-12-10",
+      "text": "L.L.Beanの日本支社が2027年2月で事業を終え、南口から歩いて約2分の国内旗艦店「Flagship 吉祥寺店」も2月21日に閉店する（全国の直営店で最後まで残る店）。南口の駅前で買い物の目的地になってきた店が抜けるため、跡に何が入るかで南口の人の流れが変わる。"
+    },
+    {
       "date": "2026-10-09",
       "text": "吉祥寺ワールドビアフェス2026（10月9日〜18日）が開かれ、横丁の小さな飲み屋をはしごさせる仕掛けで夜の回遊を強めた。"
     }
@@ -378,6 +382,10 @@
     {
       "title": "ハモニカ横丁（Time Out Tokyo）",
       "url": "https://www.timeout.jp/tokyo/ja/nightlife/yokocho-guide-hamonica-yokocho"
+    },
+    {
+      "title": "オンラインストア・店舗 閉店スケジュールについて（L.L.Bean公式）",
+      "url": "https://www.llbean.co.jp/news/info-20261128-1.html"
     }
   ],
   "analyzedAt": "2026-10-30T03:00:00.000Z"
