@@ -322,12 +322,25 @@
     ],
     "hopping": "南口の立ち飲みで乾杯、本場のタイ料理で食事。歓楽街は通らずに、北口の静かな店で締める。"
   },
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-16",
+      "text": "北口の錦糸3丁目のビル「ELMINA錦糸町」に、10月のイタリアンバル「Sanire」、11月18日の「赤から錦糸町北口店」（69席）、12月1日の立ち飲み「VIVI STAND」と、飲む店が3か月続けて開いた。「北口は家族の休日、南口は夜」と分かれてきた錦糸町で、北口にも仕事帰りの客の行き先が増えている。"
+    }
+  ],
   "sources": [
     {
       "title": "錦糸町の街の紹介（野村不動産ソリューションズ）",
       "url": "https://www.nomu.com/machikara/394/"
+    },
+    {
+      "title": "赤から錦糸町北口店 グランドオープン（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000180.000126693.html"
+    },
+    {
+      "title": "錦糸3丁目にスタンディングバー「VIVI STAND」（号外NET 墨田区）",
+      "url": "https://sumida.goguynet.jp/2026/12/09/vivistand-open/"
     }
   ],
-  "analyzedAt": "2026-10-30T03:00:00.000Z"
+  "analyzedAt": "2026-12-15T21:51:34.000Z"
 }
