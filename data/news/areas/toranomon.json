@@ -1,7 +1,16 @@
 {
   "areaId": "toranomon",
-  "updatedAt": "2026-12-13T21:49:31.000Z",
+  "updatedAt": "2026-12-19T21:49:13.000Z",
   "items": [
+    {
+      "date": "2026-12-09",
+      "kind": "イベント",
+      "title": "虎ノ門横丁のPOPUPレストラン、12月はMOMO Stand Tokyo・CHA・Bar Primaが数日ずつ交代で営業",
+      "url": "https://www.toranomonhills.com/toranomonyokocho/",
+      "source": "虎ノ門ヒルズ（虎ノ門横丁）",
+      "summary": "虎ノ門ヒルズの虎ノ門横丁にある期間限定の区画で、12月はMOMO Stand Tokyoが9日〜15日、CHAが17日〜22日、Bar Primaが23日〜26日に営業する。",
+      "impact": "横丁の一区画を数日から1週間ごとに入れ替え、何度来ても新しい店がある状態をつくっている。"
+    },
     {
       "date": "2026-11-20",
       "kind": "開業",
