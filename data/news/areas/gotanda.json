@@ -1,7 +1,16 @@
 {
   "areaId": "gotanda",
-  "updatedAt": "2026-12-14T21:46:54.000Z",
+  "updatedAt": "2026-12-20T21:47:43.000Z",
   "items": [
+    {
+      "date": "2026-12-01",
+      "kind": "開業",
+      "title": "五反田駅から歩いて1分に「BUZZ darts&sports 五反田店」、12月1日開業、朝5時まで営業",
+      "url": "https://buzz-darts-sports.com/news/open-gotanda",
+      "source": "BUZZ darts&sports（公式）",
+      "summary": "ダーツの店「BUZZ darts&sports」が、五反田駅から歩いて1分の場所に五反田店を12月1日に開いた。朝5時まで営業する。",
+      "impact": "終電の後も遊べる店が駅前に増え、夜遅くの飲食の客にもつながる。"
+    },
     {
       "date": "2026-11-28",
       "kind": "開業",
