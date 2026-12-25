@@ -1,7 +1,16 @@
 {
   "areaId": "akihabara",
-  "updatedAt": "2026-12-18T21:47:51.000Z",
+  "updatedAt": "2026-12-25T21:46:08.000Z",
   "items": [
+    {
+      "date": "2026-12-26",
+      "kind": "開業",
+      "title": "秋葉原〜御徒町の高架下に、アニメイトの「POP ＠P CAFE -AKIHABARA-」が12月26日開業、隣の書店と連携",
+      "url": "https://prtimes.jp/main/html/rd/p/000000642.000015279.html",
+      "source": "ジェイアール東日本都市開発（PR TIMES）",
+      "summary": "JR秋葉原駅と御徒町駅の間の高架下、SEEKBASE AKI-OKA MANUFACTUREに、アニメイトのカフェ「POP ＠P CAFE -AKIHABARA-」が12月26日に開く。10月に開いた書店SHOSEN BASE LABと連携し、本を読みながら食事や酒を楽しめる店にする。昼はカレーやパスタ、夜はビールやハイボールも出し、営業は11時30分から22時まで。",
+      "impact": "いつものコラボカフェとは違う形で、本と食事で長く居られるアニメの店が、電気街口から歩いて3分の高架下にできる。"
+    },
     {
       "date": "2026-12-16",
       "kind": "開業",

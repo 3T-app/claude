@@ -1,7 +1,16 @@
 {
   "areaId": "machida",
-  "updatedAt": "2026-12-19T21:49:13.000Z",
+  "updatedAt": "2026-12-25T21:46:08.000Z",
   "items": [
+    {
+      "date": "2027-01-17",
+      "kind": "閉店",
+      "title": "町田シエロの「久美堂 四丁目店」が2027年1月17日で閉店へ、63年の営業",
+      "url": "https://machida.goguynet.jp/2026/12/14/hisamido-4chometen-heiten/",
+      "source": "号外NET 町田市",
+      "summary": "町田シエロの1階にある書店、久美堂 四丁目店が、2027年1月17日で閉店する。63年の歴史がある店。",
+      "impact": "駅の周りの本屋が一つ減る。"
+    },
     {
       "date": "2026-12-18",
       "kind": "開業",
